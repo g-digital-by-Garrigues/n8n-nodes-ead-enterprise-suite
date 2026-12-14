@@ -1,0 +1,51 @@
+{
+  "name": "@g-digital/n8n-nodes-ead-enterprise-suite",
+  "version": "2.1.2",
+  "description": "EAD Enterprise Suite: signatures, evidence, notifications, dossiers.",
+  "license": "MIT",
+  "homepage": "https://github.com/g-digital-by-Garrigues/n8n-nodes-ead-enterprise-suite#readme",
+  "author": { "name": "g-digital by Garrigues", "email": "g-digital@garrigues.com" },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/g-digital-by-Garrigues/n8n-nodes-ead-enterprise-suite"
+  },
+  "bugs": {
+    "url": "https://github.com/g-digital-by-Garrigues/n8n-nodes-ead-enterprise-suite/issues"
+  },
+  "keywords": [
+    "n8n",
+    "n8n-community-node-package",
+    "digital-trust",
+    "ead-enterprise-suite"
+  ],
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "n8n-node build",
+    "lint": "n8n-node lint",
+    "lint:fix": "n8n-node lint --fix",
+    "prepublishOnly": "npm run build"
+  },
+  "files": [
+    "dist"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "strict": true,
+    "credentials": [
+      "dist/credentials/EadEnterpriseSuiteApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/EadEnterpriseSuite/EadEnterpriseSuite.node.js"
+    ]
+  },
+  "dependencies": {},
+  "peerDependencies": {
+    "n8n-workflow": "*"
+  },
+  "devDependencies": {
+    "@n8n/node-cli": "*",
+    "@types/node": "^20.0.0",
+    "eslint": "9.39.4",
+    "typescript": "5.9.3"
+  }
+}
